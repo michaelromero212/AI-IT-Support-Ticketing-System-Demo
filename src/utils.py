@@ -106,7 +106,7 @@ def truncate_text(text: str, max_length: int = 100) -> str:
     return text[:max_length - 3] + "..."
 
 
-def validate_ticket_text(text: str) -> tuple[bool, Optional[str]]:
+def validate_ticket_text(text: str):
     """
     Validate ticket text input.
     

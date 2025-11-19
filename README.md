@@ -58,7 +58,9 @@ git clone <your-repo-url>
 cd AI-IT-Support-Ticketing-System-Demo
 ```
 
-### 2. Create Virtual Environment
+### 2. Create Virtual Environment ⚠️ **REQUIRED**
+
+**This step is essential!** Always use a virtual environment to avoid conflicts with system Python packages.
 
 **macOS/Linux:**
 ```bash
@@ -71,6 +73,8 @@ source venv/bin/activate
 python -m venv venv
 venv\Scripts\activate
 ```
+
+You should see `(venv)` at the beginning of your terminal prompt when activated.
 
 ### 3. Install Dependencies
 
